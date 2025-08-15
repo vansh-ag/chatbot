@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Plant-Based Protein Cookies",
+    "price": 299,
+    "category": "snacks",
+    "tags": ["vegan", "protein-rich", "gluten-free"],
+    "features": "12g plant protein, no added sugar"
+  },
+  {
+    "name": "Quinoa Energy Bites",
+    "price": 249,
+    "category": "snacks",
+    "tags": ["vegan", "superfood", "natural"],
+    "features": "Made with dates and coconut"
+  },
+  {
+    "name": "Oats & Chia Seed Bars",
+    "price": 349,
+    "category": "breakfast",
+    "tags": ["protein-rich", "healthy", "vegan"],
+    "features": "15g protein, chia seeds, oats"
+  },
+  {
+    "name": "Brown Rice Puffs",
+    "price": 99,
+    "category": "snacks",
+    "tags": ["low-calorie", "gluten-free"],
+    "features": "Roasted puffs with sea salt and pepper"
+  },
+  {
+    "name": "Almond Butter Protein Bars",
+    "price": 275,
+    "category": "snacks",
+    "tags": ["protein-rich", "keto", "vegan"],
+    "features": "Almond butter with pea protein"
+  },
+  {
+    "name": "Handblock Print Kurta",
+    "price": 1499,
+    "category": "ethnic wear",
+    "tags": ["cotton", "ethnic", "summer"],
+    "features": "100% cotton, breathable fabric"
+  },
+  {
+    "name": "Cotton Anarkali Suit",
+    "price": 1799,
+    "category": "ethnic wear",
+    "tags": ["festive", "flared", "cotton"],
+    "features": "Dupatta set with floral prints"
+  },
+  {
+    "name": "Chikankari Kurti",
+    "price": 899,
+    "category": "ethnic wear",
+    "tags": ["handmade", "summer", "cotton"],
+    "features": "White cotton kurti with thread embroidery"
+  },
+  {
+    "name": "Oversized Cotton Tee",
+    "price": 799,
+    "category": "casual wear",
+    "tags": ["casual", "cotton", "budget"],
+    "features": "Oversized fit, trendy look"
+  },
+  {
+    "name": "Graphic Print T-shirt",
+    "price": 699,
+    "category": "casual wear",
+    "tags": ["unisex", "casual", "cotton"],
+    "features": "100% cotton with bold front print"
+  },
+  {
+    "name": "Yoga Fit Leggings",
+    "price": 999,
+    "category": "casual wear",
+    "tags": ["fitness", "stretchable", "breathable"],
+    "features": "Moisture-wicking and high-waist fit"
+  },
+  {
+    "name": "Herbal Green Tea Mix",
+    "price": 199,
+    "category": "beverages",
+    "tags": ["detox", "organic", "vegan"],
+    "features": "Green tea with tulsi and lemongrass"
+  },
+  {
+    "name": "Dry Fruit Granola",
+    "price": 399,
+    "category": "breakfast",
+    "tags": ["fiber-rich", "no refined sugar"],
+    "features": "Mixed with almonds, oats, and raisins"
+  },
+  {
+    "name": "Cashew Protein Balls",
+    "price": 259,
+    "category": "snacks",
+    "tags": ["protein", "nuts", "natural"],
+    "features": "Cashew base with dates and coconut"
+  },
+  {
+    "name": "Vegan Protein Powder (Chocolate)",
+    "price": 1299,
+    "category": "supplements",
+    "tags": ["vegan", "protein", "gluten-free"],
+    "features": "Pea and brown rice protein blend"
+  },
+  {
+    "name": "Ethnic Printed Palazzos",
+    "price": 799,
+    "category": "ethnic wear",
+    "tags": ["cotton", "summer", "festive"],
+    "features": "Printed palazzos with elastic waistband"
+  },
+  {
+    "name": "Amla Candy Jar",
+    "price": 180,
+    "category": "snacks",
+    "tags": ["immunity", "natural", "herbal"],
+    "features": "Sweet and tangy dried amla bites"
+  },
+  {
+    "name": "Kombucha Bottle - Ginger Lemon",
+    "price": 250,
+    "category": "beverages",
+    "tags": ["probiotic", "detox", "vegan"],
+    "features": "Sparkling fermented green tea"
+  },
+  {
+    "name": "Men’s Linen Kurta",
+    "price": 1399,
+    "category": "ethnic wear",
+    "tags": ["linen", "traditional", "summer"],
+    "features": "Solid color kurta with mandarin collar"
+  },
+  {
+    "name": "Sleeveless Cotton Top",
+    "price": 499,
+    "category": "casual wear",
+    "tags": ["lightweight", "summer", "cotton"],
+    "features": "Minimalist sleeveless top in pastel colors"
+  },
+  {
+    "name": "Mini Millet Crackers",
+    "price": 220,
+    "category": "snacks",
+    "tags": ["gluten-free", "diabetic-friendly"],
+    "features": "Low GI, baked and crunchy"
+  },
+  {
+    "name": "Trail Mix Pouch",
+    "price": 349,
+    "category": "snacks",
+    "tags": ["high-fiber", "natural", "nut mix"],
+    "features": "Almonds, cranberries, pumpkin seeds"
+  },
+  {
+    "name": "Ragi Almond Cookies",
+    "price": 199,
+    "category": "snacks",
+    "tags": ["ragi", "fiber-rich", "kid-friendly"],
+    "features": "With jaggery and no refined flour"
+  },
+  {
+    "name": "Printed Cotton Dupatta",
+    "price": 399,
+    "category": "ethnic wear",
+    "tags": ["lightweight", "colorful", "cotton"],
+    "features": "Traditional prints with tassels"
+  },
+  {
+    "name": "Collar Neck Casual Shirt",
+    "price": 999,
+    "category": "casual wear",
+    "tags": ["office", "cotton", "minimal"],
+    "features": "Smart-fit, solid colors"
+  },
+  {
+    "name": "Puffed Amaranth Bars",
+    "price": 150,
+    "category": "snacks",
+    "tags": ["healthy", "protein", "gluten-free"],
+    "features": "Puffed amaranth with jaggery"
+  },
+  {
+    "name": "Organic Muesli",
+    "price": 379,
+    "category": "breakfast",
+    "tags": ["fiber", "wholegrain", "natural"],
+    "features": "Rolled oats, seeds and fruits"
+  },
+  {
+    "name": "Turmeric Latte Mix",
+    "price": 299,
+    "category": "beverages",
+    "tags": ["ayurvedic", "immunity", "herbal"],
+    "features": "Blend of turmeric, pepper, cinnamon"
+  },
+  {
+    "name": "Vegan Cheesy Nachos",
+    "price": 189,
+    "category": "snacks",
+    "tags": ["plant-based", "cheese-free", "gluten-free"],
+    "features": "Tapioca cheese flavor"
+  },
+  {
+    "name": "Women's Cotton Straight Kurti",
+    "price": 899,
+    "category": "ethnic wear",
+    "tags": ["cotton", "light", "printed"],
+    "features": "Straight fit with 3/4 sleeves"
+  },
+  {
+    "name": "High-Protein Makhana",
+    "price": 210,
+    "category": "snacks",
+    "tags": ["low-calorie", "roasted", "protein-rich"],
+    "features": "With peri peri seasoning"
+  },
+  {
+    "name": "Almond Rose Ladoo",
+    "price": 270,
+    "category": "snacks",
+    "tags": ["festival", "dry fruit", "sugar-free"],
+    "features": "With rose petals and ghee"
+  },
+  {
+    "name": "Women’s Straight Fit Jeans",
+    "price": 1199,
+    "category": "casual wear",
+    "tags": ["denim", "comfortable", "stretchable"],
+    "features": "Mid-rise, blue wash"
+  },
+  {
+    "name": "Men’s Slim Fit Chinos",
+    "price": 1190,
+    "category": "casual wear",
+    "tags": ["office", "lightweight", "cotton"],
+    "features": "Available in beige, olive, navy"
+  },
+  {
+    "name": "Instant Poha Mix",
+    "price": 125,
+    "category": "breakfast",
+    "tags": ["ready-to-eat", "healthy", "no preservatives"],
+    "features": "With mustard, curry leaves, and peanuts"
+  },
+  {
+    "name": "Bamboo Print Kurti",
+    "price": 999,
+    "category": "ethnic wear",
+    "tags": ["eco-friendly", "light", "organic"],
+    "features": "Soft bamboo fabric for summer"
+  },
+  {
+    "name": "Tulsi Honey Green Tea",
+    "price": 275,
+    "category": "beverages",
+    "tags": ["stress relief", "ayurvedic", "vegan"],
+    "features": "Caffeine-free, natural sweetness"
+  },
+  {
+    "name": "Fennel Jeera Digestive Mix",
+    "price": 160,
+    "category": "snacks",
+    "tags": ["digestive", "herbal", "natural"],
+    "features": "Crunchy mix with fennel and cumin"
+  },
+  {
+    "name": "Peanut Butter Oats Cookies",
+    "price": 199,
+    "category": "snacks",
+    "tags": ["protein", "gluten-free", "kids"],
+    "features": "Soft cookies with real peanut chunks"
+  },
+  {
+    "name": "Printed Crop Top",
+    "price": 599,
+    "category": "casual wear",
+    "tags": ["cotton", "youth", "summer"],
+    "features": "Trendy crop top with bold colors"
+  },
+  {
+    "name": "Multigrain Masala Chips",
+    "price": 180,
+    "category": "snacks",
+    "tags": ["fiber", "multigrain", "tangy"],
+    "features": "Mix of jowar, ragi, bajra"
+  },
+  {
+    "name": "Banana Walnut Bar",
+    "price": 160,
+    "category": "snacks",
+    "tags": ["natural", "energy", "vegan"],
+    "features": "Banana and dates with roasted walnut"
+  },
+  {
+    "name": "Festive Dupatta Set",
+    "price": 1299,
+    "category": "ethnic wear",
+    "tags": ["occasion", "chiffon", "light"],
+    "features": "Shimmer detailing for festivals"
+  },
+  {
+    "name": "Gluten-Free Upma Mix",
+    "price": 145,
+    "category": "breakfast",
+    "tags": ["instant", "healthy", "no maida"],
+    "features": "Ragi and jowar-based upma mix"
+  },
+  {
+    "name": "Trail Mix Energy Bar",
+    "price": 210,
+    "category": "snacks",
+    "tags": ["protein", "travel", "nuts"],
+    "features": "Peanuts, cranberries, oats"
+  },
+  {
+    "name": "Straight Cotton Pants",
+    "price": 850,
+    "category": "casual wear",
+    "tags": ["workwear", "cotton", "summer"],
+    "features": "Solid colors, drawstring waist"
+  },
+  {
+    "name": "Masala Foxnuts",
+    "price": 199,
+    "category": "snacks",
+    "tags": ["makhana", "spicy", "light"],
+    "features": "Roasted and flavored with Indian spices"
+  },
+  {
+    "name": "Basic Solid T-Shirt",
+    "price": 499,
+    "category": "casual wear",
+    "tags": ["minimal", "cotton", "everyday"],
+    "features": "Comfort fit, solid pastel tones"
+  }
+]
